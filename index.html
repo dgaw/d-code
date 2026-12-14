@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="D-Code — coming soon.">
+  <meta name="description" content="D-Code — Haskell and Elm development services.">
   <meta name="theme-color" content="#f7f8f4">
-  <title>D-Code — Coming Soon</title>
+  <title>D-Code — Haskell and Elm development services</title>
   <style>
     :root {
       color-scheme: light;
@@ -55,24 +55,32 @@
       letter-spacing: -.065em;
     }
 
-    .coming-soon {
-      display: inline-block;
-      margin-top: 36px;
-      padding: 8px 15px;
-      border: 1px solid #dfe5dc;
-      border-radius: 999px;
-      background: #fff;
+    .tagline {
+      margin: 16px 0 0;
       color: var(--muted);
-      font-size: .85rem;
-      font-weight: 650;
-      letter-spacing: .08em;
-      text-transform: uppercase;
     }
 
-    footer {
-      margin-top: 64px;
-      color: var(--muted);
-      font-size: .85rem;
+    .button {
+      display: inline-block;
+      margin-top: 36px;
+      padding: 10px 20px;
+      border: 0;
+      border-radius: 999px;
+      background: var(--green);
+      color: #fff;
+      font: inherit;
+      font-weight: 650;
+      text-decoration: none;
+      transition: background-color .2s ease;
+    }
+
+    .button:hover {
+      background: #1f4d3c;
+    }
+
+    .button:focus-visible {
+      outline: 3px solid var(--ink);
+      outline-offset: 3px;
     }
   </style>
 </head>
@@ -80,7 +88,19 @@
   <main>
     <div class="mark" aria-hidden="true">λ</div>
     <h1>D-Code</h1>
-    <span class="coming-soon">Coming soon</span>
+    <p class="tagline">Haskell and Elm development services</p>
+    <a class="button" id="button" href="#" onClick="return false;">Get in touch</a>
   </main>
+  
+  <script>
+    document.getElementById("button").addEventListener("click", function (event) {
+      event.preventDefault();
+      const str1 = String.fromCharCode(108, 111, 64, 100, 45, 99);
+      const str2 = String.fromCharCode(104, 101, 108);
+      const str3 = String.fromCharCode(111, 100, 101, 46, 112, 114, 111);
+      const str4 = String.fromCharCode(109,97,105,108,116,111,58);
+      window.location.href = str4 + str2 + str1 + str3;
+    });
+  </script>
 </body>
 </html>
